@@ -1,19 +1,21 @@
-CustomShapeImageView Demo ([Play Store Demo][1])
+# miniature
+
+miniature Demo ([Play Store Demo][1])
 -------------------------
 
 Custom shape ImageView using PorterDuffXfermode with paint shapes and SVGs
 
 You can also use this gist https://gist.github.com/MostafaGazar/ee345987fa6c8924d61b if you do not want to add this library project to your codebase.
 
-[![Build Status](https://travis-ci.org/MostafaGazar/CustomShapeImageView.svg)](https://travis-ci.org/MostafaGazar/CustomShapeImageView)
-[![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-CustomShapeImageView-brightgreen.svg?style=flat)](https://android-arsenal.com/details/1/1197)
+[![Build Status](https://travis-ci.org/MostafaGazar/miniature.svg)](https://travis-ci.org/MostafaGazar/miniature)
+[![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-miniature-brightgreen.svg?style=flat)](https://android-arsenal.com/details/1/1197)
 [![Android Weekly](http://img.shields.io/badge/Android%20Weekly-%2381-2CB3E5.svg?style=flat)](http://androidweekly.net/issues/issue-81)
 [![PayPal Donations](https://img.shields.io/badge/paypal-donate-yellow.svg?style=flat)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=mmegazar%40gmail%2ecom&lc=NZ&item_name=Mostafa%20Gazar&item_number=GitHub&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
-[![Coverage Status](https://coveralls.io/repos/github/MostafaGazar/CustomShapeImageView/badge.svg?branch=master)](https://coveralls.io/github/MostafaGazar/CustomShapeImageView?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/MostafaGazar/miniature/badge.svg?branch=master)](https://coveralls.io/github/MostafaGazar/miniature?branch=master)
 
 Usage
 -----
-        <com.meg7.widget.CustomShapeImageView
+        <com.meg7.widget.miniature
             android:layout_width="64dp"
             android:layout_height="64dp"
             android:src="@drawable/sample"
@@ -40,7 +42,7 @@ Usage
             android:scaleType="centerCrop" />
 Screenshots
 ------------
-![main](https://raw.githubusercontent.com/MostafaGazar/CustomShapeImageView/master/Screenshot_2016-01-19-09-17-37.png)
+![main](https://raw.githubusercontent.com/MostafaGazar/miniature/master/Screenshot_2016-01-19-09-17-37.png)
 Libraries used
 ---------------
 * https://github.com/latemic/svg-android
