@@ -1,4 +1,4 @@
-# miniature
+# nsqadmin2hipchat
 
 miniature Demo ([Play Store Demo][1])
 -------------------------
