@@ -1,4 +1,4 @@
-# nsqadmin2hipchat
+# website
 
 miniature Demo ([Play Store Demo][1])
 -------------------------
